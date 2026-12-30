@@ -1,6 +1,6 @@
 ## Example Dataset (Hosted on Zenodo)
 
-A random 50% sample of the D2O COLTRIMS dataset (8 diaction states) is hosted on Zenodo:
+A random 50% sample of the D2O COLTRIMS dataset (8 dication states) is hosted on Zenodo:
 
 🔗 https://doi.org/10.5281/zenodo.18478576
 

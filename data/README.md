@@ -1,6 +1,6 @@
-## Full Example Dataset (Hosted on Zenodo)
+## Example Dataset (Hosted on Zenodo)
 
-The full D2O COLTRIMS example dataset (8 electronic states) is hosted on Zenodo:
+A random 50% sample of the D2O COLTRIMS dataset (8 electronic states) is hosted on Zenodo:
 
 🔗 https://doi.org/10.5281/zenodo.18478576
 
